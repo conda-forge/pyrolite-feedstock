@@ -1,5 +1,5 @@
 {% set name = "pyrolite" %}
-{% set version = "0.3.9" %}
+{% set version = "0.3.10" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyrolite-{{ version }}.tar.gz
-  sha256: 3ed94f56f621cf9aa19d2670e31daa5e9106a599ef3734adcfb7aaec9a77a31b
+  sha256: adaed877a6291b638f1e79f117349976a13d162351874f329a87d9a2383fa6d3
 
 build:
   number: 0
